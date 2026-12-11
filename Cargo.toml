@@ -1,0 +1,18 @@
+[package]
+name = "nestrs-nest-resilience"
+version = "0.1.1"
+edition = "2024"
+rust-version = "1.90"
+license = "MIT"
+repository = "https://github.com/nestrust/nestrs-resilience"
+description = "Async retry, timeout, bulkhead, and circuit breaker policies for Nest Rust"
+
+[lib]
+name = "nest_resilience"
+path = "index.rs"
+
+[dependencies]
+nest-core = { package = "nestrs-nest", path = "../nestrs-nest/packages/core", version = "0.2.0" }
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "time", "sync"] }
+tokio-util = { version = "0.7", features = ["rt"] }
