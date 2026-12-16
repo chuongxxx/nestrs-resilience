@@ -11,3 +11,10 @@ pub use resilience_service::{
     PolicyOptions, ResilienceError, ResiliencePolicy, ResilienceService, RetryOptions,
 };
 pub use tokio_util::sync::CancellationToken;
+
+#[path = "services/opossum-circuit.rs"]
+mod opossum_circuit;
+pub use opossum_circuit::{
+    OpossumCircuit, OpossumCircuitError, OpossumCircuitOptions, OpossumCircuitPhase,
+    OpossumCircuitRegistry, OpossumCircuitSnapshot, OpossumConfigError,
+};
